@@ -3,7 +3,7 @@
 ## For correctly installation and setup check install guide down
 ## Install:
 1. Unzip archive (password: flstudio),<a href="https://www.mediafire.com/file/mu84pj1hjfyoiy3/FL.Studio.v26.1.0.5530.zip/file"> download here </a>
-2. Open folder "Setup" and run FL.Studio.v26.1.0.5530_Setup
+2. Open folder "Setup" and run FL.Studio.v26.1.0.553
 3. Choose main settings for install and open FL Studio
 4. Go to "Help" --> "About" and check unlocked status
 
