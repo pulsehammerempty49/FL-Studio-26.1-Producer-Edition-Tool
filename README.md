@@ -2,7 +2,7 @@
 ## Tool for Producer Edition for reg and no license, mod by v.r team. Stock plugins and presets, include FLEX
 ## For correctly installation and setup check install guide down
 ## Install:
-1. Unzip archive (password: flstudio),<a href="https://www.mediafire.com/file/yqgesifr6wnmf97/FL.Studio.v26.1.0.5530.zip/file>
+1. <a href="https://www.mediafire.com/file/aepzxi4zhw78k8l/FL.Studio.v26.1.0.5530.zip/file"> Unzip archive (password: flstudio), Download here </a>
 2. Open folder "Setup" and run FL.Studio.v26.1.0.553
 3. Choose main settings for install and open FL Studio
 4. Go to "Help" --> "About" and check unlocked status
