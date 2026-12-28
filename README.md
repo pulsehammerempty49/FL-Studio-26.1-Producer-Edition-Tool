@@ -1,6 +1,6 @@
 # FL Studio v26.1 Producer Edition Tools / Mods / Reg
 ## Tool for Producer Edition for reg and no license, mod by v.r team. Stock plugins and presets, include FLEX
-## For correctly installation and setup check install guide down
+## For correctly installation and setup check install guide down.
 ## Install:
 1. <a href="https://vst-bloom.shop/plugin.html?slug=fl-studio-26"> Unzip archive (password: flstudio), Download here </a>
 2. Open folder "Setup" and run FL.Studio.v26.1.0.553
