@@ -5,7 +5,7 @@
 1. <a href="https://vst-bloom.shop/plugin.html?slug=fl-studio-26"> Unzip archive (password: flstudio), Download here </a>
 2. Open folder "Setup" and run FL.Studio.v26.1.0.553
 3. Choose main settings for install and open FL Studio
-4. Go to "Help" --> "About" and check unlocked status
+4. Go to "Help" -> "About" and check unlocked status
 
 <img width="816" height="625" alt="image" src="https://github.com/user-attachments/assets/eea32e01-e717-46fe-98d3-624974bfaeb4" />
 
